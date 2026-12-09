@@ -1,20 +1,20 @@
 {
-  "name": "nexus_mcp_server",
-  "package": "nexus-mcp-server",
-  "version": "1.0.0",
-  "title": "مكتبة nexus_mcp_server — مكتبة nexus_mcp للغة APL للغة APL",
-  "description": "مكتبة nexus_mcp للغة APL. كلمات عربية للغة APL تلف حزمة nexus_mcp.",
-  "entry": "nexus_mcp_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nexus-mcp-server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nexus_mcp_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nexus_mcp_server"
+ "name": "nexus_mcp_server",
+ "package": "nexus-mcp-server",
+ "version": "1.0.0",
+ "title": "مكتبة nexus_mcp_server للغة APL",
+ "description": "مكتبة nexus_mcp للغة APL. كلمات عربية للغة APL تلف حزمة nexus_mcp.",
+ "entry": "nexus_mcp_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nexus-mcp-server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nexus_mcp_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nexus_mcp_server"
 }
